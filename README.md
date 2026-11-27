@@ -110,13 +110,6 @@ El esquema de datos de la aplicación ha sido adaptado y preparado para sincroni
   * `ModelConfiguration(schema: schema, cloudKitDatabase: .automatic)`: sincroniza automáticamente con el contenedor privado de iCloud cuando los entitlements están activos.
   * **Fallback Local Automático:** Si el dispositivo no tiene iCloud configurado o aún no se han asignado los certificados de desarrollador en Xcode, la app realiza un fallback transparente a `cloudKitDatabase: .none` garantizando 0 fallos de ejecución.
 
-### Cómo activar CloudKit en Xcode (Pasos para el Desarrollador):
-1. Abre el proyecto en Xcode.
-2. Selecciona el target **Habit Manager** > pestaña **Signing & Capabilities**.
-3. Haz clic en **+ Capability** y añade **iCloud**.
-4. Marca la casilla **CloudKit** y crea/selecciona tu contenedor (ej. `iCloud.com.tudominio.HabitManager`).
-5. Haz clic en **+ Capability** y añade **Background Modes**, marcando la opción **Remote notifications** (para sincronización silenciosa entre dispositivos).
-
 ---
 
 ## 📱 Widgets Interactivos y Live Activities (WidgetKit + AppIntents + ActivityKit)
